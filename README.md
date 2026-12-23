@@ -8,11 +8,12 @@ cpower-calc-lite is a less feature-rich version of my other repo [cpower-calc](h
 
 # Downloading
 Go to [releases](https://github.com/super-user-goOSe/cpower-calc-lite/releases) and either download the .html file (Works on every device with a web-view or browser) or the converted versions:
-- .exe (Portable/Windows) - x86/ARM, 32 bit/ 64 bit
-- .exe (Installer/Windows) - x86/ARM
-- .APK (Android) -ARM
-- .AppImage (Portable/Linux) - x86/ARM, 32 bit/ 64 bit
-- .flatpak (Installer/Linux) - x86/ARM, 32 bit/ 64 bit
+- exe (Portable/Windows) - x86/ARM, 32 bit/ 64 bit
+- exe (Installer/Windows) - x86/ARM
+- APK (Android) - ARM
+- IPA (Apple iOS app) - ARM
+- AppImage (Portable/Linux) - x86/ARM, 32 bit/ 64 bit
+- flatpak (Installer/Linux) - x86/ARM, 32 bit/ 64 bit
 
 
 # What's included
