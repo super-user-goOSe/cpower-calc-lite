@@ -666,7 +666,6 @@
 Select a section below to jump directly to it in the built-in Help viewer. Each link points to the matching heading rendered inside the app.
 
 - [Introduction](#introduction)
-- [Screenshots](#screenshots)
 - [Usage](#usage)
   - [Downloading:](#downloading)
   - [Conversion/packaging:](#conversionpackaging)
@@ -731,18 +730,14 @@ Select a section below to jump directly to it in the built-in Help viewer. Each 
 - [About](#about)
 
 # Introduction
-A powerful calculator built to work on older devices, legacy browsers and E-ink readers. Its application JavaScript is written to target ECMAScript 3-era syntax. This is not an ES1/ES2 compatibility guarantee: actual support also depends on each browser’s DOM, CSS, keyboard, clipboard and rendering features. Either download it to run it offline, or open [this](https://) link to use it online. If you are looking for a modern version of this, go to [this](https://github.com/super-user-goOSe/mpower-calc) repo I made. (It's the same thing as this, except it looks nicer and is not as compatible with old devices). cpower-calc means "Compatible, Powerful Calculator" because it is compatible with a lot of things and it has a lot of powerful features.
+A very powerful calculator built to work on old devices, legacy browsers and E-ink readers. It is built using very old JavaScript and should be compatible with devices that use ES1 JS or newer. Either download it to run it offline, or open [this](https://) link to use it online. If you are looking for a modern version of this, go to [this](https://github.com/super-user-goOSe/mpower-calc) repo I made. (It's the same thing as this, except it looks nicer and is not as compatible with old devices). cpower-calc means "Compatible, Powerful Calculator" because it is compatible with a lot of things and it has a lot of powerful features.
 
 The HTML file is known to be compatible with:
 - Amazon Kindle's or other E-Readers that support web browsing.
 - Old browsers like Internet Explorer.
 - Old devices (Like old phones or computers).
-- Browsers whose JavaScript parser supports ECMAScript 3 syntax or newer. This does not guarantee that every browser API or CSS feature is supported.
+- ES3 JS (Or newer) devices.
 You can also download it in other formats too! (Listed below)
-
-
-# Screenshots
-
 
 # Usage
 ## Downloading:
@@ -779,7 +774,6 @@ These switch between different modes to help you do different types of calculati
 - AC means "All clear". This clears the output and the input but leaves the memory untouched.
 - DEL deletes the last character in the input.
 - All calculators except algebra have an Ans button - this allows you to execute further calculations. e.g. You perform 1+1=2, pressing ans will allow you to do 2 (ans) + 3 = 5.
-- Scientific and RPN calculations use the locally bundled Decimal.js 10.6.0 engine, with a selectable precision of 34, 100, 250 or 1,000 significant digits. The precision setting applies to Scientific and RPN only. Time, Ratio, Probability and the Algebra tools still use JavaScript `Number` in their numeric calculation paths, so they retain binary64 precision limits. Decimal.js greatly improves decimal precision and numeric range, but it does not provide formal error bounds for every transcendental result. See [Numerical engine and precision](#numerical-engine-and-precision) for details.
 
 ### Using scientific calculator:
 - MC means "Memory clear". This means that it erases the value that is stored in memory.
@@ -822,7 +816,7 @@ For example - if you have the number `5` in your output, M+ will add it to memor
 
 #### SHIFT mode:
 You can press the shift button or hold shift on your keyboard to toggle shift mode, shift mode just changes some buttons to other functions.
-- `:frac(a/b):` marks a fraction for stacked fraction display. The keypad inserts the opening `:frac(` for you; close it with `):`. Any whole-number part goes before the opening colon. For example, `1:frac(4/5): + 6` means `1 4/5 + 6` and evaluates to `7 4/5`.
+- frac(a/b) is used for displaying in fractions. Any number you want outside the fraction goes before or after the colons (:). e.g. 1:frac(4/5): + 6 is 1 4/5 + 6 = 7 4/5.
 - ; is used in functions as the argument separator. For example, if you use round(12.345;2) then ; separates the number you are rounding from how many decimal places you want it rounded to.
 - : is used to separate regular functions or numbers from special functions such as Ans/memory from an indexed list or recurring decimals.
 - arcsin/arccos/arctan is covered in the table above.
@@ -832,8 +826,8 @@ You can press the shift button or hold shift on your keyboard to toggle shift mo
 - Rnd rounds any number to any place. A box should appear asking what number you want to round and what you want to round it to. Negative numbers in the second box round the integers in the number, Positive numbers round the decimal places. e.g. round(3248.326;-2) outputs 3200 and round(3248.326;2) outputs 3248.33.
 - Ran# generates a random number in between 0 and 1.
 - Ranint generates a random integer number in between two integer values you input.
-- index() is a special list function used with `Ans` or `memory`. For example, after calculating `1, 2, 3`, enter `Ans:index(0)` to retrieve the first item. Use `Ans:index(0;+2)` to add 2 to the first item, producing the list `3, 2, 3`. The SHIFT index key now inserts `:index(`, so press it immediately after `Ans` or `memory`. MR supports indexed memory lists.
-- In SHIFT mode, keypad digits are inserted as recurring digits. A line (overline) above the digits marks the repeating part. For example, `0.3̅` means `0.3333…` and `0.1` followed by an overlined `428571` means `0.142857142857…`. The input syntax remains `:rec(digits):`. Results are automatically given an overline when the stored Decimal value matches a short rational cycle found with a denominator no greater than 1,000,000. This is a display heuristic, not a formal proof that an arbitrary transcendental result is rational; long periods outside the detection limit remain ordinary decimals.
+- index() is a special custom function used when dealing with comma separated lists/arrays and can be used to access the index of an item in that array and perform mathematical operations on it. For example, if you have the list 1, 2, 3 - you can use index(0) to access the first item, then you can use ; to add your arguments. e.g. index(0;+2) will add 2 to the item in index 0 so the new array is 3, 2, 3. MR supports this.
+- All the numbers in the number-pad become recurring decimals. This calculator supports appending finite or more recurring decimals, but it's meaningless as those numbers are indefinitely small because they are in front of something that already carries on forever.
 - , is used for creating separated lists (arrays) and can be used regularly (e.g. 1, 2, 3+4, 8*2) or inside of functions (e.g. round(3.23;1, 4.1256+4;0))
 
 ### Using scientific calculator by typing:
@@ -844,7 +838,7 @@ You can press the shift button or hold shift on your keyboard to toggle shift mo
 - Type todeg# or torad# and hit enter to covert between degrees and radius mode.
 - Press ESC to activate AC.
 - Press Backspace to activate DEL.
-- To type a fraction, enter `:frac(a/b):`. The fraction goes inside the parentheses; any whole-number part goes before the opening colon.
+- To type a fraction, type :frac(a/b):. The fraction goes inside the parenthesis and any numbers you want outside the fraction go before or after the colons (:)
 - To use percentage, type how much percentage you want to calculate and then of what number. you can use a%b, a%(b) or a% of b
 - Type sin()/cos()/tan() to use sin/cos/tan (put your argument(s) inside the parenthesis).
 - Type asin()/acos()/atan() to use sin^-1/cos^-1/tan^-1 (put your argument(s) inside the parenthesis).
@@ -863,7 +857,7 @@ You can press the shift button or hold shift on your keyboard to toggle shift mo
 - Type . to use decimal point.
 - Type , to use list separator character.
 - Press enter to use =.
-- Type `:frac(a/b):` to request stacked fraction display. Remember both colons; the on-screen fraction key inserts the opening `:frac(` automatically, and pressing the matching `)` while editing that fraction adds the closing colon.
+- Type frac(a/b) to output division in a fractional form.
 - Type ; or : to use semicolon or colon.
 - Press Ctrl+Z to undo and Ctrl+Y to redo and Ctrl+C to copy anything and Ctrl+V to paste anything in.
 - Type root(a;b) to find the root of any number using any index.
@@ -871,8 +865,8 @@ You can press the shift button or hold shift on your keyboard to toggle shift mo
 - Type rnd(a;b) to use round a to b amount of decimal/integer places.
 - Type Ran# to generate a random decimal between 0 and 1.
 - Type ranint(a;b) to generate a random integer between a and b.
-- Type `Ans:index(a;b, x;y)` or `memory:index(a;b, x;y)` to use index. The SHIFT index key inserts `:index(` automatically; use it after `Ans` or `memory`.
-- Type `:rec(x):` to enter a recurring decimal. Recurring decimal results are automatically displayed with an overline above the repeating digits when a short rational repetend can be identified safely.
+- Type :index(a;b, x;y): to use index.
+- Type :rec(x): to use recurring decimal.
 - Use the arrow keys to navigate your input.
 
 
@@ -1355,22 +1349,51 @@ The output is zero-padded so that the different fields remain easy to distinguis
 
 #### Entering time values:
 
-The number of colon-separated fields determines how the input is interpreted:
+The number of fields you enter determines how the input is interpreted.
 
-- **Two fields (`DDD:HH`)** represent days and hours. For example, `003:22` means 3 days and 22 hours.
-- **Three fields (`HH:MM:SS`)** represent hours, minutes and seconds. For example, `01:30:45` means 1 hour, 30 minutes and 45 seconds.
-- **Four fields (`DDD:HH:MM:SS`)** represent days, hours, minutes and seconds. For example, `001:02:03:04` means 1 day, 2 hours, 3 minutes and 4 seconds.
-- **More than four fields** use the extended format, adding milliseconds, microseconds, nanoseconds and picoseconds: `DDD:HH:MM:SS:mmm:μμμ:nnn:pppppp`.
+**Two fields: DDD:HH**
+
+Two-field input represents days and hours.
 
 For example:
+
+```text
+003:22
+```
+
+Means 3 days and 22 hours.
+
+**Three fields: HH:MM:SS**
+
+Three-field input represents hours, minutes and seconds.
+
+For example:
+
+```text
+01:30:45
+```
+
+Means 1 hour, 30 minutes and 45 seconds.
+
+**Four to eight fields: DDD:HH:MM:SS:mmm:μμμ:nnn:pppppp**
+
+Four or more fields use the full format.
+
+For example:
+
+```text
+001:02:03:04
+```
+
+Means 1 day, 2 hours, 3 minutes and 4 seconds.
+
+You can also enter the smaller time units:
 
 ```text
 000:00:00:01:001:002:003:000004
 ```
 
 This represents 1 second, 1 millisecond, 2 microseconds, 3 nanoseconds and 4 picoseconds.
-
-In short: entering **2 fields** uses days and hours (`DDD:HH`); entering **3 fields** uses hours, minutes and seconds (`HH:MM:SS`); entering **4 fields** uses days, hours, minutes and seconds; entering **more than 4 fields** uses the extended full format with sub-second units.
 
 #### Automatic normalisation:
 
@@ -1393,8 +1416,6 @@ It normalises to:
 This is equivalent to 2 days, 2 hours, 2 minutes and 10 seconds.
 
 You do not have to manually convert overflowing minutes or seconds.
-
-Function arguments are separated with semicolons (`;`), not commas. `Avg` and `Sum` accept multiple values; for example, `avg(1hr;30min)` calculates the average of one hour and 30 minutes, while `sum(1hr;30min)` adds them together.
 
 ### Time units:
 
@@ -1424,10 +1445,6 @@ Means 60 minutes.
 You can also type unit names directly. The calculator recognises common alternatives such as `s`, `sec`, `seconds`, `min`, `minutes`, `hr`, `hours`, `day` and `days`.
 
 The microsecond button displays `μs`, but inserts `us` into the expression for compatibility.
-
-The supported units are `ps`, `ns`, `μs`, `ms`, `sec`, `min`, `hr` and `day`. For example, `60min * 60` produces `3600min`, while `60min * 60min` produces `3600min²`.
-
-Use semicolons (`;`) between function arguments. `Avg` and `Sum` accept multiple values, for example `avg(1hr;30min)` and `sum(1hr;30min)`.
 
 ### Time keypad buttons:
 
@@ -1466,9 +1483,9 @@ The button area underneath the main keypad contains additional functions and uni
 | hr | Appends hours. | `5hr` |
 | day | Appends days. | `5day` |
 | Power | Inserts exponentiation. | `(2min)^2` |
-| toseconds() | Converts a duration to seconds | `toseconds(5min)` → `300` |
-| tominutes() | Converts a duration to minutes | `tominutes(2hr)` → `120` |
-| tohours() | Converts a duration to hours | `tohours(90min)` → `1.5` |
+| toseconds() | Converts time to seconds | toseconds(5min) |
+| tominutes() | Converts time to seconds | toseconds(5min) |
+| tohours() | Converts time to seconds | toseconds(5min) |
 
 There are also three function buttons on the main keypad:
 
@@ -1709,7 +1726,7 @@ This is useful when you want to use a converted value in another mathematical ex
 - Multiplication and division can create higher or lower time dimensions.
 - Function arguments are separated using semicolons, not commas.
 - `Ans` retains the previous result's time dimension and unit information.
-- Time calculations still use JavaScript `Number`, so they retain binary64 range and precision limits. The Scientific/RPN precision selector does not change Time calculations.
+- The calculator uses JavaScript numeric arithmetic internally, so extremely precise values are ultimately limited by floating-point precision.
 - Time calculations are based on durations, not calendar dates, time zones or daylight-saving changes.
 - You cannot raise a unit of time to a power using another unit of time. e.g. 2min^2min will error. You can however do 2min^2.
 
@@ -2642,106 +2659,8 @@ The rate λ cannot be negative. The calculator currently supports λ up to 1000 
 
 
 
-# Numerical engine and precision
-
-## Decimal.js in the Scientific calculator
-
-The Scientific and RPN calculators use the bundled **Decimal.js 10.6.0** engine for numeric calculations. The minified library is embedded directly in `calculator.html`, so the calculator does not need a CDN, network connection or separate JavaScript file at runtime. The original Decimal.js copyright and MIT licence notice are retained in the bundled source.
-
-[Decimal.js source and documentation](https://github.com/MikeMcl/decimal.js)
-
-Decimal.js represents decimal values using a sign, an integer coefficient and a base-10 exponent. It performs arithmetic using a configurable number of significant digits. This avoids many of the binary floating-point representation issues associated with JavaScript `Number`, and supports much larger and smaller magnitudes within its configured exponent range.
-
-The calculator currently applies Decimal.js to the **Scientific and RPN calculation engine**. Time, Ratio, Probability and the symbolic/numerical Algebra tools still contain JavaScript `Number`-based calculations. The Scientific precision selector does not change those other engines.
-
-## Precision settings
-
-The Scientific precision setting is available in Help → About → Calculator precision. It changes the Decimal.js significant-digit precision used by subsequent Scientific and RPN operations.
-
-| Setting | Significant digits |
-|---|---:|
-| Standard | 34 |
-| High | 100 |
-| Very high | 250 |
-| Extreme | 1,000 |
-
-Higher precision can increase calculation time and memory use, particularly on older e-ink readers. The setting affects future operations; it cannot restore digits that were discarded by an earlier calculation at a lower precision.
-
-Decimal.js has a finite configurable exponent range. This build retains the library defaults, with maximum and minimum exponent magnitudes of approximately `9 × 10^15`. Precision and exponent range are different: precision controls significant digits, while exponent range controls how large or small a represented magnitude can be.
-
-## Fractions
-
-The Scientific calculator uses Decimal.js's built-in `toFraction()` method for fraction display. This is not the separate Fraction.js library. When a maximum denominator is supplied for display, the displayed fraction is a bounded rational approximation of the Decimal value; it should not be mistaken for proof that an irrational result is an exact rational number. Explicit rational inputs such as `1/3` are evaluated to the configured decimal precision, not retained as an exact symbolic fraction throughout every operation.
-
-Fraction.js has not been bundled in this build. A future integration would need its source and licence to be included, plus a separate review of its old-browser compatibility and integer-precision limits.
-
-## Accuracy and important limitations
-
-Arbitrary-precision decimal arithmetic is more capable than binary64 for many calculations, but it does not make every result exact or formally proven.
-
-- Decimal.js rounds arithmetic to the configured significant-digit precision and rounding mode. The current calculator uses half-up rounding for the configured Decimal context.
-- Irrational and transcendental results (for example π, `sin()`, `ln()` and non-integer powers) are numerical approximations. More configured precision generally retains more digits, but it is not an interval proof.
-- Decimal.js does not automatically provide rigorous error bounds for every result. It is not a ball-arithmetic or interval-arithmetic package.
-- Some user-interface operations, conversions and all non-Scientific calculator modes still use JavaScript `Number`; those parts therefore retain binary64 limitations.
-- Trigonometric results depend on the selected DEG/RAD mode. Input values are parsed from their original decimal text into Decimal.js in the Scientific parser.
-- Extremely high precision may be slow or memory-intensive on older browsers and devices.
-
-Do not use this calculator as the sole source for safety-critical engineering, medical, financial, scientific or other high-consequence decisions. Independently verify important results with suitable reference software and domain-specific checks.
-
-## Third-party libraries and licensing
-
-| Library | Bundled version | Purpose | Licence |
-|---|---|---|---|
-| [Decimal.js](https://github.com/MikeMcl/decimal.js) | 10.6.0 | Arbitrary-precision decimal arithmetic for Scientific and RPN | MIT |
-
-Decimal.js is distributed under the MIT licence. Its original copyright and licence notice is retained in the embedded minified source. The calculator's own GPL-3.0 licence is separate from this third-party licence.
-
-Other libraries that may be useful for precision work are not runtime dependencies in this build:
-
-- **mpmath** is a Python library and can be useful as an independent high-precision test oracle. It is not a browser dependency.
-- **GMP + MPFR** are native libraries; using them in a browser would require a WebAssembly/native build and a separate compatibility assessment.
-- **Arb / FLINT** provide ball or interval arithmetic with rigorous error-bound capabilities, but are not bundled.
-- **Fraction.js** is not bundled. Decimal.js's own rational-conversion method is used for Scientific fraction presentation.
-- **Complex.js** is not bundled as a separate dependency.
-
-# Qalculate-style features and compatibility boundary
-
-The syntax examples in the Qalculate feature list describe a much larger computer-algebra and engineering system than the current cpower-calc! parser. cpower-calc! is **not currently a Qalculate-compatible parser**, and the following examples must not be assumed to work simply because they resemble calculator syntax.
-
-## Available in the current build
-
-- Scientific arithmetic with Decimal.js precision settings, elementary functions, trigonometry, logarithms, factorials, roots, rounding, percentages, lists and indexed list values.
-- Recurring-decimal input and the short-cycle recurring-result display described in [SHIFT mode](#shift-mode).
-- Polynomial-focused Algebra tools, including simplification and the equation/polynomial tools documented in the Algebra sections.
-- Time-duration arithmetic and the time units documented in [Time units](#time-units).
-- Multi-component Ratio calculations.
-- Probability tools for single events, two events, Bayes' theorem, permutations/combinations, binomial, normal and Poisson distributions.
-
-## Not yet implemented as general expression syntax
-
-The current parser does not provide a general physical-unit algebra, a large physical-constants database, uncertainty propagation or interval arithmetic, arbitrary complex-number expressions, a general symbolic calculus system, general matrix/vector expressions, the full statistics/regression function family, ISO date/time-zone parsing, or arbitrary-base conversion expressions such as `52 to base 32`. Some individual ideas overlap with existing calculators, but the Qalculate examples are not yet supported as written.
-
-## Recommended calculator split for the expanded feature set
-
-To keep the Scientific, Time, Ratio and Probability calculators understandable and compatible with older browsers, the larger feature set should be added as dedicated tools rather than inserted into the current Decimal parser:
-
-1. **Units & Constants** — dimensional unit expressions, SI prefixes, common metric/imperial conversions, physical constants and a conversion result showing the source and target units. Currency conversion would need a separately updated exchange-rate source and therefore cannot be promised as offline/live at the same time.
-2. **Symbolic & Complex** — variable and function definitions, exact fractions, complex numbers, equation systems, factorisation, partial fractions, differentiation, integration and limits. This needs a computer-algebra engine, not JavaScript `Number` arithmetic.
-3. **Matrices & Statistics** — vectors, matrices, determinants, inverses, transpose, dot/cross products, descriptive statistics, regression and common statistical tests. Matrix dimensions and statistical sample assumptions must be validated explicitly.
-4. **Uncertainty & Intervals** — uncertainty values, propagation rules, interval arithmetic and interval-aware functions. The selected propagation model must be visible because standard-deviation/variance propagation and interval arithmetic are not interchangeable.
-5. **Date & Number Bases** — calendar dates, timestamps, time zones and radix/base conversion. The existing Time calculator remains focused on durations rather than calendar dates.
-
-A practical implementation can share a numerical-expression layer across the new tools, while keeping symbolic, unit-aware, matrix and interval values as distinct data types. They should not be forced through the current scalar Decimal-only parser.
-
-## Candidate JavaScript engines under evaluation
-
-- [Math.js](https://mathjs.org/docs/) offers an expression parser and data types for BigNumbers, fractions, complex numbers, matrices and units. Its [download page](https://mathjs.org/download.html) documents browser use and an ES5-compatible JavaScript engine target. The exact pinned bundle still needs to be tested on the target Kindle browser before it is made a runtime dependency.
-- [Nerdamer](https://nerdamer.com/) is a symbolic mathematics engine. Its browser bundle and documented functions cover symbolic algebra, equation solving, calculus, vectors and matrices. The current 2.x implementation is a substantial TypeScript rewrite, so its generated bundle and actual syntax level also need compatibility testing before integration.
-
-Neither candidate is bundled in this build. Their APIs and syntax are not identical to Qalculate's; cpower-calc! would still need a deliberate syntax adapter, validation, feature tests, licence notices and offline bundling. The current standalone file continues to use its existing bundled Decimal.js engine for Scientific and RPN calculations.
-
 # LICENSE Summary
-Copyright (C) 2026 super-user-goose
+Copyright (C) 2026 super-user-goOSe
 
 Summary of the GNU General Public License version 3 (GPL-3.0)
 
@@ -2791,15 +2710,16 @@ See the full license for the applicable warranty terms
 # About
 Released Version: v1.0.0
 
-Internal Version: v6.3.0
+Internal Version: v8.2.0
 
 Developer: [super_user_goOSe (su_goOSe)](https://github.com/super-user-goOSe)
 
-GitHub: [cpower-calc (Compatible, Powerful Calculator)](https://github.com/super-user-goOSe/cpower-calc)
+GitHub: [cpower-calc-lite (Compatible, Powerful Calculator Lite)](https://github.com/super-user-goOSe/cpower-calc)
 
-Date published: 22nd December 2026
+Date published: 23rd December 2026
 
-Copyright (C) 2026 super-user-goose
+Copyright (c) 2026 super-user-goOSe
+
 
       </script></div>
   </div>
