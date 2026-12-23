@@ -1,19 +1,11 @@
 # Introduction
 cpower-calc-lite is a less feature-rich version of my other repo [cpower-calc](https://github.com/super-user-goOSe/cpower-calc), however it is focused on having better compatibility with even older devices. It runs completely offline and does not gather any telemetry.
 
-
-# Screenshots
-
+Demo: https://super-user-goose.github.io/cpower-calc-lite
 
 
 # Downloading
-Go to [releases](https://github.com/super-user-goOSe/cpower-calc-lite/releases) and either download the .html file (Works on every device with a web-view or browser) or the converted versions:
-- exe (Portable/Windows) - x86/ARM, 32 bit/ 64 bit
-- exe (Installer/Windows) - x86/ARM
-- APK (Android) - ARM
-- IPA (Apple iOS app) - ARM
-- AppImage (Portable/Linux) - x86/ARM, 32 bit/ 64 bit
-- flatpak (Installer/Linux) - x86/ARM, 32 bit/ 64 bit
+Go to [releases](https://github.com/super-user-goOSe/cpower-calc-lite/releases) and download the calculator.html file (Works on every device with a web-view or browser) and run it.
 
 
 # What's included
