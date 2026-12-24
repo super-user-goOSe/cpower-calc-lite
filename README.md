@@ -13,10 +13,20 @@ Go to [releases](https://github.com/super-user-goOSe/cpower-calc-lite/releases) 
 - Algebra calculator and simplifyer.
 - Time calculator
 - Ratio calculator
+- Probability calculator
+
 - Help/Settings tab (Keeps the HELP.md file embedded in it so you can search anything up or refer to it)
   - Dark/Light/High-contrast mode
   - Resize text
-  - 
+  - High contrast
+  - Larger answer displays
+  - Compact keypads
+  - Tall buttons and dialogue boxes
+  - Calculator behaviour
+  - Convert scientific calculator to reverse polish notation (RPN) calculator.
+  - Evaluate exponentiation left to right (default: right to left).
+  - Invoke touch screen keyboard when typing in the input box.
+  - Scientific/RPN calculator precision (From 34 to 1000 significant figures)
 Refer to the [HELP.md](https://github.com/super-user-goOSe/cpower-calc-lite/blob/main/HELP.md) document on this repository to find out more.
 
 
