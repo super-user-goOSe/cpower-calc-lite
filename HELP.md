@@ -3,112 +3,112 @@
   <sub>Navigate through the documentation</sub>
 </div>
 
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#introduction">Introduction</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#introduction">Introduction</a></p>
 
 <details open>
-<summary><a href="https://github.com/super-user-goOSe/cpower-calc#usage"><strong>Usage</strong></a></summary>
+<summary><a href="https://github.com/super-user-goOSe/cpower-calc-lite#usage"><strong>Usage</strong></a></summary>
 
 <blockquote>
 
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#downloading">Downloading</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#downloading">Downloading</a></p>
 
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#conversionpackaging">Conversion/packaging</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#conversionpackaging">Conversion/packaging</a></p>
 
 <details>
-<summary><a href="https://github.com/super-user-goOSe/cpower-calc#how-to-use">How to use</a></summary>
+<summary><a href="https://github.com/super-user-goOSe/cpower-calc-lite#how-to-use">How to use</a></summary>
 
 <blockquote>
 
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#basics">Basics</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#basics">Basics</a></p>
 
 <details>
-<summary><a href="https://github.com/super-user-goOSe/cpower-calc#using-scientific-calculator">Using scientific calculator</a></summary>
+<summary><a href="https://github.com/super-user-goOSe/cpower-calc-lite#using-scientific-calculator">Using scientific calculator</a></summary>
 
 <blockquote>
 
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#shift-mode">Shift mode</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#using-scientific-calculator-by-typing">Using by typing</a></p>
-
-</blockquote>
-</details>
-
-<details>
-<summary><a href="https://github.com/super-user-goOSe/cpower-calc#using-algebra-calculator">Using algebra calculator</a></summary>
-
-<blockquote>
-
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#basics-1">Basics</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#algebra-keypad-buttons">Keypad buttons</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#simplifying-expressions">Simplifying expressions</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#equation-solver-and-rearranger">Equation solver and rearranger</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#linear-equation-solver">Linear equation solver</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#quadratic-equation-solver">Quadratic equation solver</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#advanced-polynomial-tools">Polynomial tools</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#notes">Notes</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#shift-mode">Shift mode</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#using-scientific-calculator-by-typing">Using by typing</a></p>
 
 </blockquote>
 </details>
 
 <details>
-<summary><a href="https://github.com/super-user-goOSe/cpower-calc#using-time-calculator">Using time calculator</a></summary>
+<summary><a href="https://github.com/super-user-goOSe/cpower-calc-lite#using-algebra-calculator">Using algebra calculator</a></summary>
 
 <blockquote>
 
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#basics-2">Basics</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#time-input-format">Time input format</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#entering-time-values">Entering time values</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#automatic-normalisation">Automatic normalisation</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#time-units">Time units</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#time-keypad-buttons">Time keypad buttons</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#additional-time-buttons">Additional time buttons</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#basic-arithmetic">Basic arithmetic</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#powers">Powers</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#time-functions">Time functions</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#unit-conversions">Unit conversions</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#notes-1">Notes</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#basics-1">Basics</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#algebra-keypad-buttons">Keypad buttons</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#simplifying-expressions">Simplifying expressions</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#equation-solver-and-rearranger">Equation solver and rearranger</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#linear-equation-solver">Linear equation solver</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#quadratic-equation-solver">Quadratic equation solver</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#advanced-polynomial-tools">Polynomial tools</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#notes">Notes</a></p>
 
 </blockquote>
 </details>
 
 <details>
-<summary><a href="https://github.com/super-user-goOSe/cpower-calc#using-ratio-calculator">Using ratio calculator</a></summary>
+<summary><a href="https://github.com/super-user-goOSe/cpower-calc-lite#using-time-calculator">Using time calculator</a></summary>
 
 <blockquote>
 
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#basics-3">Basics</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#ratio-keypad-buttons">Ratio keypad buttons</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#simplifying-ratios">Simplifying ratios</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#ratio-arithmetic">Ratio arithmetic</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#multi-part-ratio-arithmetic">Multi-part ratio arithmetic</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#scaling-ratios">Scaling ratios</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#shares">Shares</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#comparing-ratios">Comparing ratios</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#additional-functions">Additional functions</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#ratio-powers">Ratio powers</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#notes-2">Notes</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#basics-2">Basics</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#time-input-format">Time input format</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#entering-time-values">Entering time values</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#automatic-normalisation">Automatic normalisation</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#time-units">Time units</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#time-keypad-buttons">Time keypad buttons</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#additional-time-buttons">Additional time buttons</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#basic-arithmetic">Basic arithmetic</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#powers">Powers</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#time-functions">Time functions</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#unit-conversions">Unit conversions</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#notes-1">Notes</a></p>
 
 </blockquote>
 </details>
 
 <details>
-<summary><a href="https://github.com/super-user-goOSe/cpower-calc#using-probability-calculator">Using probability calculator</a></summary>
+<summary><a href="https://github.com/super-user-goOSe/cpower-calc-lite#using-ratio-calculator">Using ratio calculator</a></summary>
 
 <blockquote>
 
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#undo-and-redo">Undo and Redo</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#single-event">Single event</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#two-events">Two events</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#bayes-theorem">Bayes' theorem</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#permutations-and-combinations">Permutations and combinations</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#binomial-distribution">Binomial distribution</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#normal-distribution">Normal distribution</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#poisson-distribution">Poisson distribution</a></p>
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#notes-3">Notes</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#basics-3">Basics</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#ratio-keypad-buttons">Ratio keypad buttons</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#simplifying-ratios">Simplifying ratios</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#ratio-arithmetic">Ratio arithmetic</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#multi-part-ratio-arithmetic">Multi-part ratio arithmetic</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#scaling-ratios">Scaling ratios</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#shares">Shares</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#comparing-ratios">Comparing ratios</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#additional-functions">Additional functions</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#ratio-powers">Ratio powers</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#notes-2">Notes</a></p>
 
 </blockquote>
 </details>
 
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#help-tab">Help tab</a></p>
+<details>
+<summary><a href="https://github.com/super-user-goOSe/cpower-calc-lite#using-probability-calculator">Using probability calculator</a></summary>
+
+<blockquote>
+
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#undo-and-redo">Undo and Redo</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#single-event">Single event</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#two-events">Two events</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#bayes-theorem">Bayes' theorem</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#permutations-and-combinations">Permutations and combinations</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#binomial-distribution">Binomial distribution</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#normal-distribution">Normal distribution</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#poisson-distribution">Poisson distribution</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#notes-3">Notes</a></p>
+
+</blockquote>
+</details>
+
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#help-tab">Help tab</a></p>
 
 </blockquote>
 </details>
@@ -116,13 +116,13 @@
 </blockquote>
 </details>
 
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#license-summary">LICENSE Summary</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#license-summary">LICENSE Summary</a></p>
 
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#about">About</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc-lite#about">About</a></p>
 
 
 # Introduction
-A very powerful calculator built to work on old devices, legacy browsers and E-ink readers. It is built using very old JavaScript and should be compatible with devices that use ES1 JS or newer. Either download it to run it offline, or open [this](https://) link to use it online. If you are looking for a modern version of this, go to [this](https://github.com/super-user-goOSe/mpower-calc) repo I made. (It's the same thing as this, except it looks nicer and is not as compatible with old devices). cpower-calc means "Compatible, Powerful Calculator" because it is compatible with a lot of things and it has a lot of powerful features.
+A very powerful calculator built to work on old devices, legacy browsers and E-ink readers. It is built using very old JavaScript and should be compatible with devices that use ES1 JS or newer. Either download it to run it offline, or open [this](https://) link to use it online. If you are looking for a modern version of this, go to [this](https://github.com/super-user-goOSe/mpower-calc) repo I made. (It's the same thing as this, except it looks nicer and is not as compatible with old devices). cpower-calc-lite means "Compatible, Powerful Calculator" because it is compatible with a lot of things and it has a lot of powerful features.
 
 The HTML file is known to be compatible with:
 - Amazon Kindle's or other E-Readers that support web browsing.
@@ -133,8 +133,8 @@ You can also download it in other formats too! (Listed below)
 
 # Usage
 ## Downloading:
-- Opening cpower-calc is pretty easy, all you have to do is download the HTML file from the [releases page](https://github.com/super-user-goOSe/cpower-calc/releases) and then run it.
-- Alternatively, download the project as a zip file buy clicking the green "Code" button at the top of [this page](https://github.com/super-user-goOSe/cpower-calc) and clicking "Download Zip". Once you have downloaded the source, extract it and open calculator.html.
+- Opening cpower-calc-lite is pretty easy, all you have to do is download the HTML file from the [releases page](https://github.com/super-user-goOSe/cpower-calc-lite/releases) and then run it.
+- Alternatively, download the project as a zip file buy clicking the green "Code" button at the top of [this page](https://github.com/super-user-goOSe/cpower-calc-lite) and clicking "Download Zip". Once you have downloaded the source, extract it and open calculator.html.
 
 ## Conversion/packaging:
 - You can use tools on the web, command line tools or GUI tools to convert the HTML file to whatever type you want.
@@ -2035,7 +2035,7 @@ The rate λ cannot be negative. The calculator currently supports λ up to 1000 
   - Hide irrelevant text: Only shows the blocks where your search term is relevant.
   - You can enable them both to hide irrelevant blocks and also highlight text to find what you are searching for more quickly.
 
-- Below the search bar is this whole README.md file so that you can read it offline and stay inside cpower-calc
+- Below the search bar is this whole README.md file so that you can read it offline and stay inside cpower-calc-lite
 
 
 
@@ -2078,12 +2078,12 @@ preserve the copyright notice above and the attribution to
 super-user-goOSe in the source code or appropriate legal notices.
 
 This is a summary, not the license. The complete GPL-3.0 text is in
-the [LICENSE](https://github.com/super-user-goOSe/cpower-calc?tab=License-1-ov-file)
+the [LICENSE](https://github.com/super-user-goOSe/cpower-calc-lite?tab=License-1-ov-file)
 file and governs the software.
 
 The software is provided without warranty as described in the GPL-3.0.
 See the full license for the applicable warranty terms
-[here](https://github.com/super-user-goOSe/cpower-calc?tab=License-1-ov-file).
+[here](https://github.com/super-user-goOSe/cpower-calc-lite?tab=License-1-ov-file).
 
 --------------
 
@@ -2094,7 +2094,7 @@ Internal Version: v8.2.0
 
 Developer: [super_user_goOSe (su_goOSe)](https://github.com/super-user-goOSe)
 
-GitHub: [cpower-calc-lite (Compatible, Powerful Calculator Lite)](https://github.com/super-user-goOSe/cpower-calc)
+GitHub: [cpower-calc-lite (Compatible, Powerful Calculator Lite)](https://github.com/super-user-goOSe/cpower-calc-lite)
 
 Date published: 23rd December 2026
 
