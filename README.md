@@ -1,3 +1,8 @@
+# Important Note
+cpower-calc-lite was originally kept because it was less cluttered (As in had less features than cpower-calc so it wasn't so overwhelming.), however there are new settings in cpower-calc to hide/show tabs and enable/disable minimalist mode. So I have decided to cease updates on this repository (Only rarely might it be updated for e.g. security, compatibility or accessibility changes). However, I will keep this repo public as this version is smaller, lighter (Less resource intensive on something with very low memory) and depends less on newer (but still ancient) ES5 JavaScript. cpower-calc-lite is designed with ES3 JavaScript. **Do not expect Issues to be acknowledged or improvements to be made.**
+
+
+
 # Introduction
 cpower-calc-lite is a less feature-rich version of my other repo [cpower-calc](https://github.com/super-user-goOSe/cpower-calc), however it is focused on having better compatibility with even older devices. It runs completely offline and does not gather any telemetry.
 
