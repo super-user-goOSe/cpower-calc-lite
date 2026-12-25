@@ -44,7 +44,7 @@ The GNU General Public License version 3 (GPL-3.0) is a copyleft software licens
 
 Some important requirements:
 
-    When distributing an unchanged source-code copy, keep the applicable copyright, license, and no-warranty notices intact, and provide a copy of the GPL with the program.
+  When distributing an unchanged source-code copy, keep the applicable copyright, license, and no-warranty notices intact, and provide a copy of the GPL with the program.
     When distributing a modified source version, mark that you changed it and give a relevant date. Distribute the covered work under the GPL, and keep the required notices.
     If you distribute the program in compiled or other non-source form, you must also provide the corresponding source code by one of the methods allowed by GPLv3. The corresponding source generally includes the source needed to modify and rebuild the covered work.
     You may charge for copies, support, or warranty protection. You may not impose additional restrictions that take away recipients’ rights under the GPL.
