@@ -72,7 +72,7 @@ The software is provided without warranty as described in the GPL-3.0. See the f
 # About
 Released Version: v1.0.0
 
-Internal Version: v6.3.0
+Internal Version: v8.2.0
 
 Developer: [super_user_goOSe (su_goOSe)](https://github.com/super-user-goOSe)
 
